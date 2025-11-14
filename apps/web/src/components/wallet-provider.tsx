@@ -17,7 +17,7 @@ const connectors = connectorsForWallets(
     },
   ],
   {
-    appName: "my-celo-app",
+    appName: "Metabreez",
     projectId: process.env.NEXT_PUBLIC_WC_PROJECT_ID!,
   }
 );

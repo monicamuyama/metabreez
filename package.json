@@ -1,7 +1,7 @@
 {
-  "name": "my-celo-app",
+  "name": "metabreez",
   "version": "0.1.0",
-  "description": "A new Celo blockchain project",
+  "description": "A mini app integrated in minipay to enable lightning payments",
   "private": true,
   "scripts": {
     "build": "turbo build",

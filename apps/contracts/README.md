@@ -1,6 +1,6 @@
-# my-celo-app - Smart Contracts
+# Metabreez - Smart Contracts
 
-This directory contains the smart contracts for my-celo-app, built with Hardhat and optimized for the Celo blockchain.
+This directory contains the smart contracts for Metabreez, built with Hardhat and optimized for the Celo blockchain.
 
 ## 🚀 Quick Start
 
